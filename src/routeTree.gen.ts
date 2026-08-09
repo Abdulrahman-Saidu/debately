@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DebateRouteImport } from './routes/debate'
+import { Route as TopicsRouteImport } from './routes/topics'
 import { Route as WatchRouteImport } from './routes/watch'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const DebateRoute = DebateRouteImport.update({
   path: '/debate',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TopicsRoute = TopicsRouteImport.update({
+  id: '/topics',
+  path: '/topics',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WatchRoute = WatchRouteImport.update({
   id: '/watch',
   path: '/watch',
@@ -32,30 +38,34 @@ const WatchRoute = WatchRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/debate': typeof DebateRoute
+  '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/debate': typeof DebateRoute
+  '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/debate': typeof DebateRoute
+  '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/debate' | '/watch'
+  fullPaths: '/' | '/debate' | '/topics' | '/watch'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/debate' | '/watch'
-  id: '__root__' | '/' | '/debate' | '/watch'
+  to: '/' | '/debate' | '/topics' | '/watch'
+  id: '__root__' | '/' | '/debate' | '/topics' | '/watch'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DebateRoute: typeof DebateRoute
+  TopicsRoute: typeof TopicsRoute
   WatchRoute: typeof WatchRoute
 }
 
@@ -75,6 +85,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DebateRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/topics': {
+      id: '/topics'
+      path: '/topics'
+      fullPath: '/topics'
+      preLoaderRoute: typeof TopicsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/watch': {
       id: '/watch'
       path: '/watch'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DebateRoute: DebateRoute,
+  TopicsRoute: TopicsRoute,
   WatchRoute: WatchRoute,
 }
 export const routeTree = rootRouteImport
