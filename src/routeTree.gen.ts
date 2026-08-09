@@ -16,6 +16,7 @@ import { Route as MoreRouteImport } from './routes/more'
 import { Route as ProfileRouteImport } from './routes/profile'
 import { Route as RankingsRouteImport } from './routes/rankings'
 import { Route as SearchRouteImport } from './routes/search'
+import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as TopicsRouteImport } from './routes/topics'
 import { Route as WatchRouteImport } from './routes/watch'
 
@@ -54,6 +55,11 @@ const SearchRoute = SearchRouteImport.update({
   path: '/search',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TopicsRoute = TopicsRouteImport.update({
   id: '/topics',
   path: '/topics',
@@ -73,6 +79,7 @@ export interface FileRoutesByFullPath {
   '/profile': typeof ProfileRoute
   '/rankings': typeof RankingsRoute
   '/search': typeof SearchRoute
+  '/settings': typeof SettingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
@@ -84,6 +91,7 @@ export interface FileRoutesByTo {
   '/profile': typeof ProfileRoute
   '/rankings': typeof RankingsRoute
   '/search': typeof SearchRoute
+  '/settings': typeof SettingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
@@ -96,6 +104,7 @@ export interface FileRoutesById {
   '/profile': typeof ProfileRoute
   '/rankings': typeof RankingsRoute
   '/search': typeof SearchRoute
+  '/settings': typeof SettingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
@@ -109,6 +118,7 @@ export interface FileRouteTypes {
     | '/profile'
     | '/rankings'
     | '/search'
+    | '/settings'
     | '/topics'
     | '/watch'
   fileRoutesByTo: FileRoutesByTo
@@ -120,6 +130,7 @@ export interface FileRouteTypes {
     | '/profile'
     | '/rankings'
     | '/search'
+    | '/settings'
     | '/topics'
     | '/watch'
   id:
@@ -131,6 +142,7 @@ export interface FileRouteTypes {
     | '/profile'
     | '/rankings'
     | '/search'
+    | '/settings'
     | '/topics'
     | '/watch'
   fileRoutesById: FileRoutesById
@@ -143,6 +155,7 @@ export interface RootRouteChildren {
   ProfileRoute: typeof ProfileRoute
   RankingsRoute: typeof RankingsRoute
   SearchRoute: typeof SearchRoute
+  SettingsRoute: typeof SettingsRoute
   TopicsRoute: typeof TopicsRoute
   WatchRoute: typeof WatchRoute
 }
@@ -198,6 +211,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SearchRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/topics': {
       id: '/topics'
       path: '/topics'
@@ -223,6 +243,7 @@ const rootRouteChildren: RootRouteChildren = {
   ProfileRoute: ProfileRoute,
   RankingsRoute: RankingsRoute,
   SearchRoute: SearchRoute,
+  SettingsRoute: SettingsRoute,
   TopicsRoute: TopicsRoute,
   WatchRoute: WatchRoute,
 }
