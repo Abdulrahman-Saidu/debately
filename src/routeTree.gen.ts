@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CommunityRouteImport } from './routes/community'
 import { Route as DebateRouteImport } from './routes/debate'
+import { Route as MoreRouteImport } from './routes/more'
 import { Route as RankingsRouteImport } from './routes/rankings'
 import { Route as TopicsRouteImport } from './routes/topics'
 import { Route as WatchRouteImport } from './routes/watch'
@@ -29,6 +30,11 @@ const CommunityRoute = CommunityRouteImport.update({
 const DebateRoute = DebateRouteImport.update({
   id: '/debate',
   path: '/debate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MoreRoute = MoreRouteImport.update({
+  id: '/more',
+  path: '/more',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RankingsRoute = RankingsRouteImport.update({
@@ -51,6 +57,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/community': typeof CommunityRoute
   '/debate': typeof DebateRoute
+  '/more': typeof MoreRoute
   '/rankings': typeof RankingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
@@ -59,6 +66,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/community': typeof CommunityRoute
   '/debate': typeof DebateRoute
+  '/more': typeof MoreRoute
   '/rankings': typeof RankingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
@@ -68,20 +76,36 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/community': typeof CommunityRoute
   '/debate': typeof DebateRoute
+  '/more': typeof MoreRoute
   '/rankings': typeof RankingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/community' | '/debate' | '/rankings' | '/topics' | '/watch'
+  fullPaths:
+    | '/'
+    | '/community'
+    | '/debate'
+    | '/more'
+    | '/rankings'
+    | '/topics'
+    | '/watch'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/community' | '/debate' | '/rankings' | '/topics' | '/watch'
+  to:
+    | '/'
+    | '/community'
+    | '/debate'
+    | '/more'
+    | '/rankings'
+    | '/topics'
+    | '/watch'
   id:
     | '__root__'
     | '/'
     | '/community'
     | '/debate'
+    | '/more'
     | '/rankings'
     | '/topics'
     | '/watch'
@@ -91,6 +115,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CommunityRoute: typeof CommunityRoute
   DebateRoute: typeof DebateRoute
+  MoreRoute: typeof MoreRoute
   RankingsRoute: typeof RankingsRoute
   TopicsRoute: typeof TopicsRoute
   WatchRoute: typeof WatchRoute
@@ -117,6 +142,13 @@ declare module '@tanstack/react-router' {
       path: '/debate'
       fullPath: '/debate'
       preLoaderRoute: typeof DebateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/more': {
+      id: '/more'
+      path: '/more'
+      fullPath: '/more'
+      preLoaderRoute: typeof MoreRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/rankings': {
@@ -147,6 +179,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CommunityRoute: CommunityRoute,
   DebateRoute: DebateRoute,
+  MoreRoute: MoreRoute,
   RankingsRoute: RankingsRoute,
   TopicsRoute: TopicsRoute,
   WatchRoute: WatchRoute,

@@ -22,7 +22,6 @@ const LOCKED = [
   { icon: Sparkles, t: "Debately Pro", d: "Cosmetic themes, ad removal, deeper stats." },
 ];
 
-export default function noop() {}
 
 function MorePage() {
   return (
