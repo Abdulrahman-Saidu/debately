@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DebateRouteImport } from './routes/debate'
+import { Route as RankingsRouteImport } from './routes/rankings'
 import { Route as TopicsRouteImport } from './routes/topics'
 import { Route as WatchRouteImport } from './routes/watch'
 
@@ -22,6 +23,11 @@ const IndexRoute = IndexRouteImport.update({
 const DebateRoute = DebateRouteImport.update({
   id: '/debate',
   path: '/debate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RankingsRoute = RankingsRouteImport.update({
+  id: '/rankings',
+  path: '/rankings',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TopicsRoute = TopicsRouteImport.update({
@@ -38,12 +44,14 @@ const WatchRoute = WatchRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/debate': typeof DebateRoute
+  '/rankings': typeof RankingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/debate': typeof DebateRoute
+  '/rankings': typeof RankingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
@@ -51,20 +59,22 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/debate': typeof DebateRoute
+  '/rankings': typeof RankingsRoute
   '/topics': typeof TopicsRoute
   '/watch': typeof WatchRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/debate' | '/topics' | '/watch'
+  fullPaths: '/' | '/debate' | '/rankings' | '/topics' | '/watch'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/debate' | '/topics' | '/watch'
-  id: '__root__' | '/' | '/debate' | '/topics' | '/watch'
+  to: '/' | '/debate' | '/rankings' | '/topics' | '/watch'
+  id: '__root__' | '/' | '/debate' | '/rankings' | '/topics' | '/watch'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DebateRoute: typeof DebateRoute
+  RankingsRoute: typeof RankingsRoute
   TopicsRoute: typeof TopicsRoute
   WatchRoute: typeof WatchRoute
 }
@@ -83,6 +93,13 @@ declare module '@tanstack/react-router' {
       path: '/debate'
       fullPath: '/debate'
       preLoaderRoute: typeof DebateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rankings': {
+      id: '/rankings'
+      path: '/rankings'
+      fullPath: '/rankings'
+      preLoaderRoute: typeof RankingsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/topics': {
@@ -105,6 +122,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DebateRoute: DebateRoute,
+  RankingsRoute: RankingsRoute,
   TopicsRoute: TopicsRoute,
   WatchRoute: WatchRoute,
 }
