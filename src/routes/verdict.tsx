@@ -5,6 +5,7 @@ import { BackButton } from "@/components/db/BackButton";
 import { Panel, RatingChip, TeamTag, VerdictBadge } from "@/components/db/primitives";
 import { Button } from "@/components/ui/button";
 import { participants, verdictFlags, keyMoments, topics } from "@/lib/mock";
+import type { SlotId } from "@/lib/teams";
 
 export const Route = createFileRoute("/verdict")({
   head: () => ({
@@ -124,7 +125,7 @@ function RatingRow({
 }: {
   name: string;
   avatar: string;
-  slot: "A" | "B";
+  slot: SlotId;
   rating: number;
 }) {
   const delta = DELTAS[name] ?? 0;
