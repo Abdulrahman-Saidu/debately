@@ -34,11 +34,11 @@ export const Route = createFileRoute("/")({
 });
 
 const ACTIONS = [
-  { label: "Quick Debate", icon: Zap, to: "/debate" as const },
-  { label: "Create Debate", icon: Plus, to: "/debate" as const },
-  { label: "Watch Live", icon: Radio, to: "/watch" as const },
-  { label: "Debate a Bot", icon: Bot, to: "/debate" as const },
-  { label: "Invite a Friend", icon: UserPlus, to: "/community" as const },
+  { label: "Quick Debate", icon: Zap, to: "/debate" as const, locked: false },
+  { label: "Create Debate", icon: Plus, to: "/debate" as const, locked: false },
+  { label: "Watch Live", icon: Radio, to: "/watch" as const, locked: false },
+  { label: "Debate a Bot", icon: Bot, to: "/debate" as const, locked: false },
+  { label: "Invite a Friend", icon: UserPlus, to: "/community" as const, locked: false },
   { label: "Tournaments", icon: Trophy, to: "/more" as const, locked: true },
 ];
 
@@ -68,7 +68,6 @@ function HomePage() {
               <Panel key={a.label} locked={a.locked} className="p-0">
                 <Link
                   to={a.to}
-                  disabled={a.locked}
                   className="flex min-h-11 flex-col items-start gap-3 p-4 hover:bg-elevated"
                 >
                   <a.icon className="size-6 text-primary-300" />
@@ -80,8 +79,8 @@ function HomePage() {
 
           <div className="grid gap-4 sm:grid-cols-3">
             {[
-              { t: "Continue Debate", s: topics[0].title },
-              { t: "Topic of the Day", s: topics[1].title },
+              { t: "Continue Debate", s: topics[0]!.title },
+              { t: "Topic of the Day", s: topics[1]!.title },
               { t: "Review: vs jaiko11", s: "Won by 12 votes · ▲ +14" },
             ].map((c) => (
               <Panel key={c.t} className="p-4">
@@ -163,7 +162,7 @@ function HomePage() {
 
           <Panel className="p-4">
             <p className="text-[12px] font-semibold text-subtle">DAILY TOPIC</p>
-            <p className="mt-2 text-[16px] font-semibold">{topics[4].title}</p>
+            <p className="mt-2 text-[16px] font-semibold">{topics[4]!.title}</p>
             <Button className="mt-4 w-full" asChild>
               <Link to="/countdown">
                 Join <ArrowRight />
