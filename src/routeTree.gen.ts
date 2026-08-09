@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as CommunityRouteImport } from './routes/community'
+import { Route as CountdownRouteImport } from './routes/countdown'
 import { Route as DebateRouteImport } from './routes/debate'
 import { Route as MoreRouteImport } from './routes/more'
 import { Route as OnboardingRouteImport } from './routes/onboarding'
@@ -35,6 +36,11 @@ const AuthRoute = AuthRouteImport.update({
 const CommunityRoute = CommunityRouteImport.update({
   id: '/community',
   path: '/community',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CountdownRoute = CountdownRouteImport.update({
+  id: '/countdown',
+  path: '/countdown',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DebateRoute = DebateRouteImport.update({
@@ -87,6 +93,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
   '/community': typeof CommunityRoute
+  '/countdown': typeof CountdownRoute
   '/debate': typeof DebateRoute
   '/more': typeof MoreRoute
   '/onboarding': typeof OnboardingRoute
@@ -101,6 +108,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
   '/community': typeof CommunityRoute
+  '/countdown': typeof CountdownRoute
   '/debate': typeof DebateRoute
   '/more': typeof MoreRoute
   '/onboarding': typeof OnboardingRoute
@@ -116,6 +124,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
   '/community': typeof CommunityRoute
+  '/countdown': typeof CountdownRoute
   '/debate': typeof DebateRoute
   '/more': typeof MoreRoute
   '/onboarding': typeof OnboardingRoute
@@ -132,6 +141,7 @@ export interface FileRouteTypes {
     | '/'
     | '/auth'
     | '/community'
+    | '/countdown'
     | '/debate'
     | '/more'
     | '/onboarding'
@@ -146,6 +156,7 @@ export interface FileRouteTypes {
     | '/'
     | '/auth'
     | '/community'
+    | '/countdown'
     | '/debate'
     | '/more'
     | '/onboarding'
@@ -160,6 +171,7 @@ export interface FileRouteTypes {
     | '/'
     | '/auth'
     | '/community'
+    | '/countdown'
     | '/debate'
     | '/more'
     | '/onboarding'
@@ -175,6 +187,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AuthRoute: typeof AuthRoute
   CommunityRoute: typeof CommunityRoute
+  CountdownRoute: typeof CountdownRoute
   DebateRoute: typeof DebateRoute
   MoreRoute: typeof MoreRoute
   OnboardingRoute: typeof OnboardingRoute
@@ -207,6 +220,13 @@ declare module '@tanstack/react-router' {
       path: '/community'
       fullPath: '/community'
       preLoaderRoute: typeof CommunityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/countdown': {
+      id: '/countdown'
+      path: '/countdown'
+      fullPath: '/countdown'
+      preLoaderRoute: typeof CountdownRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/debate': {
@@ -279,6 +299,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AuthRoute: AuthRoute,
   CommunityRoute: CommunityRoute,
+  CountdownRoute: CountdownRoute,
   DebateRoute: DebateRoute,
   MoreRoute: MoreRoute,
   OnboardingRoute: OnboardingRoute,
