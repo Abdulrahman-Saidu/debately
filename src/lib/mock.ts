@@ -134,3 +134,46 @@ export const leaderboard = [
   { rank: 5, name: "sigganexx", rating: 1271, delta: -3 },
   { rank: 6, name: "as_umar", rating: 1284, delta: 14 },
 ];
+
+/* ---------- Spectator comments (1v1 example debate) ---------- */
+export type Comment = {
+  id: string;
+  user: string;
+  time: string;
+  text: string;
+  likes: number;
+};
+
+export const spectatorComments: Comment[] = [
+  { id: "c1", user: "nadia_k", time: "2m", text: "That age-verification point actually landed — B never answered it.", likes: 24 },
+  { id: "c2", user: "mo_arg", time: "2m", text: "B is dodging the causation question for the third time now.", likes: 11 },
+  { id: "c3", user: "delta_reads", time: "1m", text: "Strongest opening round of the night so far.", likes: 38 },
+  { id: "c4", user: "quietstorm", time: "1m", text: "Careful, that self-harm statistic is from a single jurisdiction.", likes: 7 },
+  { id: "c5", user: "rham_speaks", time: "40s", text: "Both of them are running out of clock. Rebuttals need to be tighter.", likes: 3 },
+];
+
+/* ---------- 2v2 example debate ---------- */
+export const teamDebate = {
+  topic: "Should AI-generated art qualify for copyright?",
+  format: "2v2",
+  category: "Technology",
+  viewers: 1204,
+  remaining: "11:05",
+  participants: [
+    { id: "m1", name: "nadia_k", rating: 1844, slot: "A1" as SlotId, avatar: avatarUrl("nadia_k"), role: "Opening" },
+    { id: "m2", name: "delta_reads", rating: 1892, slot: "A2" as SlotId, avatar: avatarUrl("delta_reads"), role: "Rebuttal" },
+    { id: "m3", name: "quietstorm", rating: 1810, slot: "B1" as SlotId, avatar: avatarUrl("quietstorm"), role: "Opening" },
+    { id: "m4", name: "mo_arg", rating: 1766, slot: "B2" as SlotId, avatar: avatarUrl("mo_arg"), role: "Rebuttal" },
+  ],
+  transcript: [
+    { id: 1, slot: "A1" as SlotId, name: "nadia_k", time: "00:20", text: "Copyright protects human authorship. A prompt is a commission, not a creation." },
+    { id: 2, slot: "B1" as SlotId, name: "quietstorm", time: "01:12", text: "A photographer presses a button and owns the image. The tool has never been the author." },
+    { id: 3, slot: "A2" as SlotId, name: "delta_reads", time: "02:05", text: "A camera captures what exists. A model recombines other people's protected work." },
+    { id: 4, slot: "B2" as SlotId, name: "mo_arg", time: "03:14", text: "Then the remedy is training-data law, not stripping the output of protection." },
+  ],
+  comments: [
+    { id: "tc1", user: "as_umar", time: "3m", text: "A2 just reframed the whole round in one line.", likes: 41 },
+    { id: "tc2", user: "sigganexx", time: "2m", text: "B2 is right that these are two separate legal questions.", likes: 19 },
+    { id: "tc3", user: "jaiko11", time: "1m", text: "Team B's coordination is much cleaner this round.", likes: 9 },
+  ],
+};
