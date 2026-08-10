@@ -34,7 +34,7 @@ function ProfilePage() {
           />
           <div className="min-w-0 flex-1">
             <h1 className="text-[32px]/10 font-bold">{me.name} 🇳🇬</h1>
-            <p className="text-[14px] text-secondary">{me.handle}</p>
+            <p className="text-[14px] text-muted-foreground">{me.handle}</p>
             <p className="text-[12px] text-subtle">{me.joined}</p>
           </div>
           <div className="flex gap-2">

@@ -1,12 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Share2, Flag, ChevronDown, MessageSquare } from "lucide-react";
+import { Share2, Flag, ChevronDown } from "lucide-react";
 import { BackButton } from "@/components/db/BackButton";
 import { LiveBadge, TeamTag, VerdictBadge, Panel } from "@/components/db/primitives";
 import { TimerRing } from "@/components/db/TimerRing";
 import { Button } from "@/components/ui/button";
 import { teamStyles, type SlotId } from "@/lib/teams";
-import { participants, transcript, verdictFlags, topics } from "@/lib/mock";
+import { participants, transcript, verdictFlags, topics, spectatorComments } from "@/lib/mock";
+import { CommentSection } from "@/components/db/CommentSection";
+import { LiveVotePanel } from "@/components/db/LiveVote";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/room")({
@@ -121,26 +123,21 @@ function RoomPage() {
           </Panel>
 
           <Button size="lg" asChild>
-            <Link to="/vote">End speaking time — open voting</Link>
+            <Link to="/vote">End speaking time — close voting</Link>
           </Button>
         </div>
 
-        <Panel className="hidden h-fit lg:block">
-          <h2 className="flex items-center gap-2 border-b border-border p-4 text-[14px] font-semibold">
-            <MessageSquare className="size-5" /> Spectator comments
-          </h2>
-          <ul className="flex flex-col gap-3 p-4 text-[12px] text-secondary">
-            {[
-              ["nadia_k", "That age-verification point actually landed."],
-              ["mo_arg", "B is dodging the causation question."],
-              ["delta_reads", "Strongest round of the night so far."],
-            ].map(([u, m]) => (
-              <li key={u}>
-                <span className="font-semibold text-foreground">{u}</span> {m}
-              </li>
-            ))}
-          </ul>
-        </Panel>
+        <aside className="flex flex-col gap-4">
+          <LiveVotePanel
+            className="h-fit"
+            totalVotes={312}
+            options={[
+              { slot: "A", label: `Team A — ${participants[0]!.name}` },
+              { slot: "B", label: `Team B — ${participants[1]!.name}` },
+            ]}
+          />
+          <CommentSection comments={spectatorComments} className="h-fit" />
+        </aside>
       </section>
 
       {toast && (

@@ -39,7 +39,7 @@ export function RatingChip({
       className={cn(
         "tabular inline-flex items-center gap-1 rounded-full bg-elevated px-3 py-1 text-[12px] font-semibold",
         hasDelta && !flat && (up ? "text-success" : "text-danger"),
-        hasDelta && flat && "text-secondary",
+        hasDelta && flat && "text-muted-foreground",
         className,
       )}
     >
@@ -112,11 +112,11 @@ export function EmptyState({
 }) {
   return (
     <div className="flex flex-col items-center gap-4 rounded-lg border border-border bg-surface px-6 py-12 text-center">
-      <div className="grid size-16 place-items-center rounded-full bg-elevated text-primary-300">
+      <div className="grid size-16 place-items-center rounded-full bg-elevated text-brand-text">
         {icon}
       </div>
       <h3 className="text-[20px]/7 font-semibold">{title}</h3>
-      <p className="max-w-sm text-[14px] text-secondary">{body}</p>
+      <p className="max-w-sm text-[14px] text-muted-foreground">{body}</p>
       {action}
     </div>
   );

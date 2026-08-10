@@ -35,9 +35,9 @@ function DebatePage() {
         {mode === "pick" && (
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <Panel className="p-6">
-              <Zap className="size-6 text-primary-300" />
+              <Zap className="size-6 text-brand-text" />
               <h2 className="mt-4 text-[24px]/8 font-bold">Quick Debate</h2>
-              <p className="mt-2 text-[14px] text-secondary">
+              <p className="mt-2 text-[14px] text-muted-foreground">
                 Jump into a topic that matches your interests.
               </p>
               <Button className="mt-6 w-full" onClick={() => setMode("quick")}>
@@ -45,9 +45,9 @@ function DebatePage() {
               </Button>
             </Panel>
             <Panel className="p-6">
-              <Plus className="size-6 text-primary-300" />
+              <Plus className="size-6 text-brand-text" />
               <h2 className="mt-4 text-[24px]/8 font-bold">Create Debate</h2>
-              <p className="mt-2 text-[14px] text-secondary">Set the rules yourself.</p>
+              <p className="mt-2 text-[14px] text-muted-foreground">Set the rules yourself.</p>
               <Button variant="secondary" className="mt-6 w-full" onClick={() => setMode("create")}>
                 Configure
               </Button>
@@ -63,7 +63,7 @@ function DebatePage() {
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {topics.map((t) => (
                 <Panel key={t.id} className="flex flex-col p-4">
-                  <span className="w-fit rounded-sm bg-elevated px-2 py-1 text-[12px] text-secondary">
+                  <span className="w-fit rounded-sm bg-elevated px-2 py-1 text-[12px] text-muted-foreground">
                     {t.category}
                   </span>
                   <p className="mt-3 flex-1 text-[16px] font-semibold">{t.title}</p>

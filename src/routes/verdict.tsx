@@ -46,11 +46,11 @@ function VerdictPage() {
             <p className="text-[12px] font-semibold uppercase tracking-widest text-subtle">
               {topics[0]!.title}
             </p>
-            <p className="mt-6 text-[14px] font-semibold text-secondary">Winner</p>
+            <p className="mt-6 text-[14px] font-semibold text-muted-foreground">Winner</p>
             <h1 className="animate-[tick_600ms_cubic-bezier(0.4,0,0.2,1)] text-[40px]/12 font-extrabold">
               Team A — as_umar
             </h1>
-            <p className="mt-2 text-[16px] text-secondary">58% of the crowd. Two fewer fallacies.</p>
+            <p className="mt-2 text-[16px] text-muted-foreground">58% of the crowd. Two fewer fallacies.</p>
           </div>
         </Panel>
 
@@ -85,7 +85,7 @@ function VerdictPage() {
             {keyMoments.map((m) => (
               <li key={m.name} className="flex gap-3">
                 <TeamTag slot={m.slot} size={24} />
-                <blockquote className="text-[16px]/6 italic text-secondary">
+                <blockquote className="text-[16px]/6 italic text-muted-foreground">
                   “{m.quote}”
                   <footer className="mt-1 text-[12px] not-italic text-subtle">— {m.name}</footer>
                 </blockquote>

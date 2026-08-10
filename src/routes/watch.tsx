@@ -20,7 +20,7 @@ function WatchPage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-[1200px]">
-        <h1 className="text-[32px]/10 font-bold">Watch Live</h1>
+        <h1 className="text-[28px]/9 font-bold text-foreground sm:text-[32px]/10">Watch Live</h1>
         <div className="mt-4 flex flex-wrap gap-2">
           {["All categories", "1v1", "2v2", "Most viewers"].map((f) => (
             <Button key={f} variant="secondary" size="sm">
@@ -41,13 +41,16 @@ function WatchPage() {
                 </div>
               </div>
               <div className="flex flex-1 flex-col p-4">
-                <p className="flex-1 text-[16px] font-semibold">{d.topic}</p>
-                <div className="mt-3 flex items-center gap-2 text-[12px] text-secondary">
+                <p className="flex-1 text-[16px] font-semibold text-foreground">{d.topic}</p>
+                <div className="mt-3 flex flex-wrap items-center gap-2 text-[12px] font-medium text-muted-foreground">
+                  <span className="rounded-sm bg-elevated px-2 py-0.5 font-bold text-foreground">
+                    {d.format}
+                  </span>
                   <TeamTag slot="A" size={20} /> {d.a}
                   <TeamTag slot="B" size={20} /> {d.b}
                 </div>
                 <Button className="mt-4" asChild>
-                  <Link to="/room">Spectate</Link>
+                  <Link to={d.format === "2v2" ? "/room-team" : "/room"}>Spectate</Link>
                 </Button>
               </div>
             </Panel>

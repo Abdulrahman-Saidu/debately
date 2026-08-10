@@ -19,6 +19,7 @@ import { Route as OnboardingRouteImport } from './routes/onboarding'
 import { Route as ProfileRouteImport } from './routes/profile'
 import { Route as RankingsRouteImport } from './routes/rankings'
 import { Route as RoomRouteImport } from './routes/room'
+import { Route as RoomTeamRouteImport } from './routes/room-team'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as TopicsRouteImport } from './routes/topics'
@@ -76,6 +77,11 @@ const RoomRoute = RoomRouteImport.update({
   path: '/room',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RoomTeamRoute = RoomTeamRouteImport.update({
+  id: '/room-team',
+  path: '/room-team',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SearchRoute = SearchRouteImport.update({
   id: '/search',
   path: '/search',
@@ -118,6 +124,7 @@ export interface FileRoutesByFullPath {
   '/profile': typeof ProfileRoute
   '/rankings': typeof RankingsRoute
   '/room': typeof RoomRoute
+  '/room-team': typeof RoomTeamRoute
   '/search': typeof SearchRoute
   '/settings': typeof SettingsRoute
   '/topics': typeof TopicsRoute
@@ -136,6 +143,7 @@ export interface FileRoutesByTo {
   '/profile': typeof ProfileRoute
   '/rankings': typeof RankingsRoute
   '/room': typeof RoomRoute
+  '/room-team': typeof RoomTeamRoute
   '/search': typeof SearchRoute
   '/settings': typeof SettingsRoute
   '/topics': typeof TopicsRoute
@@ -155,6 +163,7 @@ export interface FileRoutesById {
   '/profile': typeof ProfileRoute
   '/rankings': typeof RankingsRoute
   '/room': typeof RoomRoute
+  '/room-team': typeof RoomTeamRoute
   '/search': typeof SearchRoute
   '/settings': typeof SettingsRoute
   '/topics': typeof TopicsRoute
@@ -175,6 +184,7 @@ export interface FileRouteTypes {
     | '/profile'
     | '/rankings'
     | '/room'
+    | '/room-team'
     | '/search'
     | '/settings'
     | '/topics'
@@ -193,6 +203,7 @@ export interface FileRouteTypes {
     | '/profile'
     | '/rankings'
     | '/room'
+    | '/room-team'
     | '/search'
     | '/settings'
     | '/topics'
@@ -211,6 +222,7 @@ export interface FileRouteTypes {
     | '/profile'
     | '/rankings'
     | '/room'
+    | '/room-team'
     | '/search'
     | '/settings'
     | '/topics'
@@ -230,6 +242,7 @@ export interface RootRouteChildren {
   ProfileRoute: typeof ProfileRoute
   RankingsRoute: typeof RankingsRoute
   RoomRoute: typeof RoomRoute
+  RoomTeamRoute: typeof RoomTeamRoute
   SearchRoute: typeof SearchRoute
   SettingsRoute: typeof SettingsRoute
   TopicsRoute: typeof TopicsRoute
@@ -310,6 +323,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RoomRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/room-team': {
+      id: '/room-team'
+      path: '/room-team'
+      fullPath: '/room-team'
+      preLoaderRoute: typeof RoomTeamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/search': {
       id: '/search'
       path: '/search'
@@ -366,6 +386,7 @@ const rootRouteChildren: RootRouteChildren = {
   ProfileRoute: ProfileRoute,
   RankingsRoute: RankingsRoute,
   RoomRoute: RoomRoute,
+  RoomTeamRoute: RoomTeamRoute,
   SearchRoute: SearchRoute,
   SettingsRoute: SettingsRoute,
   TopicsRoute: TopicsRoute,

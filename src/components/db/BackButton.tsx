@@ -11,7 +11,7 @@ export function BackButton({ className, to }: { className?: string; to?: string 
       aria-label="Go back"
       onClick={() => (to ? router.navigate({ to }) : router.history.back())}
       className={cn(
-        "absolute left-4 top-4 z-30 grid size-11 place-items-center rounded-full bg-surface text-secondary",
+        "absolute left-4 top-4 z-30 grid size-11 place-items-center rounded-full bg-surface text-muted-foreground",
         "border border-border transition-colors duration-150 ease-out hover:bg-elevated hover:text-foreground",
         className,
       )}

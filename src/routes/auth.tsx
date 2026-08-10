@@ -43,9 +43,9 @@ function AuthPage() {
             </Button>
             <Divider />
             <SocialRow />
-            <p className="text-center text-[14px] text-secondary">
+            <p className="text-center text-[14px] text-muted-foreground">
               Already debating?{" "}
-              <button className="font-semibold text-primary-300" onClick={() => setMode("in")}>
+              <button className="font-semibold text-brand-text" onClick={() => setMode("in")}>
                 Log in
               </button>
             </p>
@@ -57,20 +57,20 @@ function AuthPage() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Checkbox id="remember" />
-                <Label htmlFor="remember" className="text-[14px] text-secondary">
+                <Label htmlFor="remember" className="text-[14px] text-muted-foreground">
                   Remember me
                 </Label>
               </div>
-              <button className="text-[14px] text-primary-300">Forgot Password?</button>
+              <button className="text-[14px] text-brand-text">Forgot Password?</button>
             </div>
             <Button size="lg" className="w-full" asChild>
               <Link to="/onboarding">Log In</Link>
             </Button>
             <Divider />
             <SocialRow />
-            <p className="text-center text-[14px] text-secondary">
+            <p className="text-center text-[14px] text-muted-foreground">
               New?{" "}
-              <button className="font-semibold text-primary-300" onClick={() => setMode("up")}>
+              <button className="font-semibold text-brand-text" onClick={() => setMode("up")}>
                 Sign up and start debating.
               </button>
             </p>

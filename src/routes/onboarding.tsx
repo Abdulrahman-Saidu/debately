@@ -44,16 +44,16 @@ function OnboardingPage() {
       </div>
 
       <div className="mx-auto flex w-full max-w-[520px] flex-1 flex-col items-center justify-center text-center">
-        <div className="grid size-32 place-items-center rounded-full bg-elevated text-primary-300">
+        <div className="grid size-32 place-items-center rounded-full bg-elevated text-brand-text">
           <s.icon className="size-12" />
         </div>
         <h1 className="mt-8 text-[24px]/8 font-bold">{s.h}</h1>
-        <p className="mt-3 text-[16px]/6 text-secondary">{s.b}</p>
+        <p className="mt-3 text-[16px]/6 text-muted-foreground">{s.b}</p>
 
         {last && (
           <div className="mt-8 flex items-center gap-3">
             <Checkbox id="terms" checked={agreed} onCheckedChange={(v) => setAgreed(v === true)} />
-            <Label htmlFor="terms" className="text-[14px] text-secondary">
+            <Label htmlFor="terms" className="text-[14px] text-muted-foreground">
               I accept the Terms & Debate Rules
             </Label>
           </div>

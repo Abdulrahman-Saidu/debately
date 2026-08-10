@@ -13,9 +13,9 @@ const buttonVariants = cva(
           "bg-primary-500 text-primary-foreground shadow-sm hover:bg-primary-400 active:bg-primary-700",
         secondary:
           "bg-elevated text-foreground border border-border-strong hover:bg-primary-900/40",
-        ghost: "text-secondary hover:bg-elevated hover:text-foreground",
+        ghost: "text-muted-foreground hover:bg-elevated hover:text-foreground",
         danger: "bg-danger text-foreground hover:opacity-90",
-        link: "text-primary-300 underline-offset-4 hover:underline",
+        link: "text-brand-text underline-offset-4 hover:underline",
         // shadcn aliases kept so internal ui primitives keep working
         default:
           "bg-primary-500 text-primary-foreground shadow-sm hover:bg-primary-400 active:bg-primary-700",

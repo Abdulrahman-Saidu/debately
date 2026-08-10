@@ -45,7 +45,7 @@ function SettingsPage() {
                 <button
                   onClick={() => setCat(c)}
                   className={cn(
-                    "flex min-h-11 w-full items-center rounded-md px-3 text-left text-[14px] text-secondary hover:bg-elevated",
+                    "flex min-h-11 w-full items-center rounded-md px-3 text-left text-[14px] text-muted-foreground hover:bg-elevated",
                     cat === c && "bg-elevated font-semibold text-foreground",
                   )}
                 >
@@ -90,7 +90,7 @@ function SettingsPage() {
               </Row>
             </div>
           ) : (
-            <p className="mt-4 text-[14px] text-secondary">
+            <p className="mt-4 text-[14px] text-muted-foreground">
               {cat} controls appear here. Nothing to configure yet.
             </p>
           )}

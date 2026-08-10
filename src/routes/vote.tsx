@@ -28,9 +28,9 @@ function VotePage() {
     <div className="relative min-h-screen bg-canvas px-4 pb-16 pt-20">
       <BackButton to="/room" />
       <div className="mx-auto max-w-[720px]">
-        <p className="text-[14px] text-secondary">{topics[0]!.title}</p>
-        <h1 className="mt-2 text-[24px]/8 font-bold">Cast Your Vote</h1>
-        <p className="tabular mt-1 text-[14px] text-subtle">Voting closes in 0:28</p>
+        <p className="text-[14px] text-muted-foreground">{topics[0]!.title}</p>
+        <h1 className="mt-2 text-[24px]/8 font-bold text-foreground">Cast Your Vote</h1>
+        <p className="mt-1 inline-flex items-center gap-2 rounded-full bg-elevated px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-warning">Voting closed — final tally</p>
 
         <div className="mt-6 grid gap-4">
           {(["A", "B"] as const).map((slot) => (
@@ -43,7 +43,7 @@ function VotePage() {
                 )}
               >
                 <TeamTag slot={slot} size={32} />
-                <span className="flex-1 text-[16px] font-semibold">
+                <span className="flex-1 text-[16px] font-semibold text-foreground">
                   Team {slot} {voted === slot && <Check className="ml-1 inline size-4 text-success" />}
                 </span>
                 <span className="tabular text-[14px] font-bold">{RESULTS[slot]}%</span>
