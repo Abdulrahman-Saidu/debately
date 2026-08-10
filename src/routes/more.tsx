@@ -34,7 +34,7 @@ function MorePage() {
             <Panel key={f.t} locked className="p-4">
               <f.icon className="size-6 text-brand-text" />
               <h2 className="mt-3 text-[20px]/7 font-semibold">{f.t}</h2>
-              <p className="mt-1 text-[14px] text-secondary">{f.d}</p>
+              <p className="mt-1 text-[14px] text-muted-foreground">{f.d}</p>
             </Panel>
           ))}
         </div>
@@ -49,7 +49,7 @@ function MorePage() {
             ].map((r) => (
               <li key={r.t}>
                 <Link to={r.to} className="flex min-h-11 items-center gap-3 p-4 hover:bg-elevated">
-                  <r.icon className="size-5 text-secondary" />
+                  <r.icon className="size-5 text-muted-foreground" />
                   <span className="text-[14px] font-medium">{r.t}</span>
                 </Link>
               </li>

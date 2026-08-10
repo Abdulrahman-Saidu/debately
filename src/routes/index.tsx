@@ -59,7 +59,7 @@ function HomePage() {
             </div>
             <div>
               <p className="tabular text-[20px]/7 font-bold">{me.streak} Day Streak</p>
-              <p className="text-[14px] text-secondary">Debate today to keep it alive.</p>
+              <p className="text-[14px] text-muted-foreground">Debate today to keep it alive.</p>
             </div>
           </Panel>
 
@@ -172,7 +172,7 @@ function HomePage() {
 
           <Panel className="bg-gradient-to-br from-[#0f6f66] to-primary-700 p-4">
             <p className="text-[16px] font-bold">Debately Pro</p>
-            <p className="mt-1 text-[14px] text-secondary">
+            <p className="mt-1 text-[14px] text-muted-foreground">
               Deeper verdict analytics and custom room themes.
             </p>
             <Button variant="secondary" className="mt-4 w-full">

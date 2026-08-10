@@ -21,12 +21,12 @@ function TopicsPage() {
     <AppShell>
       <div className="mx-auto max-w-[1000px]">
         <h1 className="text-[32px]/10 font-bold">Topics</h1>
-        <p className="mt-2 text-[14px] text-secondary">Pick a side. The AI keeps score.</p>
+        <p className="mt-2 text-[14px] text-muted-foreground">Pick a side. The AI keeps score.</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {topics.map((t) => (
             <Panel key={t.id} className="flex items-center gap-4 p-4">
               <div className="min-w-0 flex-1">
-                <span className="rounded-sm bg-elevated px-2 py-1 text-[12px] text-secondary">
+                <span className="rounded-sm bg-elevated px-2 py-1 text-[12px] text-muted-foreground">
                   {t.category}
                 </span>
                 <p className="mt-2 text-[16px] font-semibold">{t.title}</p>

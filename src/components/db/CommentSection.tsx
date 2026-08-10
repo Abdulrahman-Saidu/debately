@@ -32,7 +32,7 @@ export function CommentSection({
       <h2 className="flex items-center gap-2 border-b border-border p-4 text-[16px] font-semibold text-foreground">
         <MessageSquare className="size-5 text-brand-text" />
         Comments
-        <span className="tabular ml-auto rounded-full bg-elevated px-2 py-0.5 text-[12px] font-semibold text-secondary">
+        <span className="tabular ml-auto rounded-full bg-elevated px-2 py-0.5 text-[12px] font-semibold text-muted-foreground">
           {list.length}
         </span>
       </h2>
@@ -45,7 +45,7 @@ export function CommentSection({
               <p className="text-[13px] font-semibold text-foreground">
                 {c.user} <span className="font-normal text-subtle">· {c.time}</span>
               </p>
-              <p className="mt-0.5 text-[14px] text-secondary">{c.text}</p>
+              <p className="mt-0.5 text-[14px] text-muted-foreground">{c.text}</p>
             </div>
             <button
               onClick={() => setLiked((l) => ({ ...l, [c.id]: !l[c.id] }))}

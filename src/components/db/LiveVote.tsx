@@ -26,7 +26,7 @@ export function LiveVotePanel({
           <span className="size-2 rounded-full bg-success animate-[live-pulse_1s_ease-in-out_infinite]" />
           Voting open
         </span>
-        <span className="tabular ml-auto text-[12px] font-semibold text-secondary">
+        <span className="tabular ml-auto text-[12px] font-semibold text-muted-foreground">
           {totalVotes.toLocaleString()} votes cast
         </span>
       </div>

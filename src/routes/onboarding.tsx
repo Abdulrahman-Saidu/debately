@@ -48,12 +48,12 @@ function OnboardingPage() {
           <s.icon className="size-12" />
         </div>
         <h1 className="mt-8 text-[24px]/8 font-bold">{s.h}</h1>
-        <p className="mt-3 text-[16px]/6 text-secondary">{s.b}</p>
+        <p className="mt-3 text-[16px]/6 text-muted-foreground">{s.b}</p>
 
         {last && (
           <div className="mt-8 flex items-center gap-3">
             <Checkbox id="terms" checked={agreed} onCheckedChange={(v) => setAgreed(v === true)} />
-            <Label htmlFor="terms" className="text-[14px] text-secondary">
+            <Label htmlFor="terms" className="text-[14px] text-muted-foreground">
               I accept the Terms & Debate Rules
             </Label>
           </div>

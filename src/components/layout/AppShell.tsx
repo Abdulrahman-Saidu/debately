@@ -47,7 +47,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       onClick={toggle}
       aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
       className={cn(
-        "grid size-11 place-items-center rounded-md text-secondary transition-colors hover:bg-elevated hover:text-foreground",
+        "grid size-11 place-items-center rounded-md text-muted-foreground transition-colors hover:bg-elevated hover:text-foreground",
         className,
       )}
     >
@@ -75,7 +75,7 @@ function Sidebar() {
               key={item.to}
               to={item.to}
               className={cn(
-                "relative flex h-11 items-center gap-3 rounded-md px-3 text-[15px] font-semibold text-secondary transition-colors duration-150 ease-out hover:bg-elevated hover:text-foreground",
+                "relative flex h-11 items-center gap-3 rounded-md px-3 text-[15px] font-semibold text-muted-foreground transition-colors duration-150 ease-out hover:bg-elevated hover:text-foreground",
                 active && "bg-elevated text-foreground",
               )}
             >
@@ -100,7 +100,7 @@ function Sidebar() {
       <div className="mt-auto flex flex-col gap-2 pt-4">
         <Link
           to="/search"
-          className="flex h-11 items-center gap-3 rounded-md px-3 text-[15px] font-medium text-secondary hover:bg-elevated hover:text-foreground"
+          className="flex h-11 items-center gap-3 rounded-md px-3 text-[15px] font-medium text-muted-foreground hover:bg-elevated hover:text-foreground"
         >
           <Search className="size-5" />
           Search
@@ -126,7 +126,7 @@ function Sidebar() {
             <button
               key={i.label}
               aria-label={i.label}
-              className="relative grid size-11 place-items-center rounded-md text-secondary hover:bg-elevated hover:text-foreground"
+              className="relative grid size-11 place-items-center rounded-md text-muted-foreground hover:bg-elevated hover:text-foreground"
             >
               <i.icon className="size-5" />
               <span className="tabular absolute right-0.5 top-0.5 rounded-full bg-primary-500 px-1 text-[10px] font-bold text-white">
@@ -138,7 +138,7 @@ function Sidebar() {
           <Link
             to="/settings"
             aria-label="Settings"
-            className="grid size-11 place-items-center rounded-md text-secondary hover:bg-elevated hover:text-foreground"
+            className="grid size-11 place-items-center rounded-md text-muted-foreground hover:bg-elevated hover:text-foreground"
           >
             <Settings className="size-5" />
           </Link>
@@ -174,7 +174,7 @@ function MobileTopBar() {
         <Link
           to="/search"
           aria-label="Search"
-          className="grid size-10 place-items-center rounded-md text-secondary hover:bg-elevated hover:text-foreground"
+          className="grid size-10 place-items-center rounded-md text-muted-foreground hover:bg-elevated hover:text-foreground"
         >
           <Search className="size-5" />
         </Link>
@@ -203,7 +203,7 @@ function BottomNav() {
               to={item.to}
               className={cn(
                 "flex min-w-11 flex-1 flex-col items-center justify-center gap-1 pt-1 text-[11px] font-semibold",
-                active ? "text-brand-text" : "text-secondary",
+                active ? "text-brand-text" : "text-muted-foreground",
               )}
             >
               <item.icon className="size-[22px]" />

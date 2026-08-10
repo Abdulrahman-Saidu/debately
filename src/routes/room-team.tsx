@@ -47,11 +47,11 @@ function TeamRoomPage() {
             <span className="rounded-sm bg-elevated px-2 py-1 text-[12px] font-bold text-foreground">
               {teamDebate.format}
             </span>
-            <span className="rounded-sm bg-elevated px-2 py-1 text-[12px] font-semibold text-secondary">
+            <span className="rounded-sm bg-elevated px-2 py-1 text-[12px] font-semibold text-muted-foreground">
               {teamDebate.category}
             </span>
             <LiveBadge viewers={teamDebate.viewers} />
-            <span className="tabular text-[12px] font-semibold text-secondary">
+            <span className="tabular text-[12px] font-semibold text-muted-foreground">
               {teamDebate.remaining} remaining
             </span>
           </div>

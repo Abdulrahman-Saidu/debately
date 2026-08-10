@@ -42,7 +42,7 @@ function WatchPage() {
               </div>
               <div className="flex flex-1 flex-col p-4">
                 <p className="flex-1 text-[16px] font-semibold text-foreground">{d.topic}</p>
-                <div className="mt-3 flex flex-wrap items-center gap-2 text-[12px] font-medium text-secondary">
+                <div className="mt-3 flex flex-wrap items-center gap-2 text-[12px] font-medium text-muted-foreground">
                   <span className="rounded-sm bg-elevated px-2 py-0.5 font-bold text-foreground">
                     {d.format}
                   </span>

@@ -28,7 +28,7 @@ function VotePage() {
     <div className="relative min-h-screen bg-canvas px-4 pb-16 pt-20">
       <BackButton to="/room" />
       <div className="mx-auto max-w-[720px]">
-        <p className="text-[14px] text-secondary">{topics[0]!.title}</p>
+        <p className="text-[14px] text-muted-foreground">{topics[0]!.title}</p>
         <h1 className="mt-2 text-[24px]/8 font-bold text-foreground">Cast Your Vote</h1>
         <p className="mt-1 inline-flex items-center gap-2 rounded-full bg-elevated px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-warning">Voting closed — final tally</p>
 
