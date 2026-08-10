@@ -128,12 +128,13 @@
   --popover: #241f3d;
 
   /* text */
-  --foreground: #f5f3fa;
-  --card-foreground: #f5f3fa;
-  --popover-foreground: #f5f3fa;
-  --text-secondary: #b7afc9;
-  --muted-foreground: #b7afc9;
-  --text-muted: #79728f;
+  --foreground: #f7f5fd;
+  --card-foreground: #f7f5fd;
+  --popover-foreground: #f7f5fd;
+  --text-secondary: #d6ccf2;
+  --muted-foreground: #d6ccf2;
+  --text-muted: #b0a4d0;
+
 
   /* semantic */
   --primary: #6631db;
