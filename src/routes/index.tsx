@@ -70,7 +70,7 @@ function HomePage() {
                   to={a.to}
                   className="flex min-h-11 flex-col items-start gap-3 p-4 hover:bg-elevated"
                 >
-                  <a.icon className="size-6 text-primary-300" />
+                  <a.icon className="size-6 text-brand-text" />
                   <span className="text-[14px] font-semibold">{a.label}</span>
                 </Link>
               </Panel>
@@ -96,7 +96,7 @@ function HomePage() {
               <p className="text-[16px] font-semibold">sigganexx</p>
               <div className="mt-1 flex items-center gap-2">
                 <RatingChip rating={1271} />
-                <span className="rounded-sm bg-team-a/15 px-2 py-0.5 text-[12px] font-semibold text-primary-300">
+                <span className="rounded-sm bg-team-a/15 px-2 py-0.5 text-[12px] font-semibold text-brand-text">
                   SIMILAR SKILL
                 </span>
               </div>
@@ -109,7 +109,7 @@ function HomePage() {
           <Panel>
             <div className="flex items-center justify-between border-b border-border p-4">
               <h2 className="text-[24px]/8 font-bold">Recent Debates</h2>
-              <Link to="/profile" className="text-[14px] text-primary-300">
+              <Link to="/profile" className="text-[14px] text-brand-text">
                 View all
               </Link>
             </div>

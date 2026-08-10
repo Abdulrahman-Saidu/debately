@@ -82,7 +82,7 @@ function Sidebar() {
               {active && (
                 <span className="absolute left-0 h-6 w-1 rounded-full bg-team-a" aria-hidden />
               )}
-              <item.icon className={cn("size-5", active ? "text-primary-300" : "opacity-80")} />
+              <item.icon className={cn("size-5", active ? "text-brand-text" : "opacity-80")} />
               {item.label}
             </Link>
           );
@@ -203,7 +203,7 @@ function BottomNav() {
               to={item.to}
               className={cn(
                 "flex min-w-11 flex-1 flex-col items-center justify-center gap-1 pt-1 text-[11px] font-semibold",
-                active ? "text-primary-300" : "text-secondary",
+                active ? "text-brand-text" : "text-secondary",
               )}
             >
               <item.icon className="size-[22px]" />

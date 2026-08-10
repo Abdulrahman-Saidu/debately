@@ -28,7 +28,7 @@ function CommunityPage() {
           action={<Button>Invite a friend</Button>}
         />
         <Panel locked className="p-6">
-          <Users className="size-6 text-primary-300" />
+          <Users className="size-6 text-brand-text" />
           <h2 className="mt-4 text-[24px]/8 font-bold">Clubs</h2>
           <p className="mt-2 text-[14px] text-secondary">
             Team leagues, club rankings and squad debates.

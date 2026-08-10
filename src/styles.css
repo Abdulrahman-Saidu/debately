@@ -60,6 +60,7 @@
   --color-danger: var(--danger);
   --color-warning: var(--warning);
   --color-live: var(--live-pulse);
+  --color-brand-text: var(--brand-text);
   --color-sidebar: var(--bg-surface);
   --color-sidebar-foreground: var(--foreground);
 
@@ -150,6 +151,7 @@
   --border-strong: rgba(255, 255, 255, 0.16);
   --input: rgba(255, 255, 255, 0.16);
   --ring: #a981ff;
+  --brand-text: #b796fe;
 
   /* teams — single global mapping */
   --team-a: #6631db;
@@ -197,6 +199,7 @@
   --border-strong: rgba(52, 17, 126, 0.26);
   --input: rgba(52, 17, 126, 0.26);
   --ring: #6631db;
+  --brand-text: #491ab1;
 
   --team-a: #6631db;
   --team-a-soft: #491ab1;

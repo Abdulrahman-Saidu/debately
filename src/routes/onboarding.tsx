@@ -44,7 +44,7 @@ function OnboardingPage() {
       </div>
 
       <div className="mx-auto flex w-full max-w-[520px] flex-1 flex-col items-center justify-center text-center">
-        <div className="grid size-32 place-items-center rounded-full bg-elevated text-primary-300">
+        <div className="grid size-32 place-items-center rounded-full bg-elevated text-brand-text">
           <s.icon className="size-12" />
         </div>
         <h1 className="mt-8 text-[24px]/8 font-bold">{s.h}</h1>

@@ -32,7 +32,7 @@ function MorePage() {
         <div className="grid gap-4 sm:grid-cols-2">
           {LOCKED.map((f) => (
             <Panel key={f.t} locked className="p-4">
-              <f.icon className="size-6 text-primary-300" />
+              <f.icon className="size-6 text-brand-text" />
               <h2 className="mt-3 text-[20px]/7 font-semibold">{f.t}</h2>
               <p className="mt-1 text-[14px] text-secondary">{f.d}</p>
             </Panel>

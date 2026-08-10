@@ -35,7 +35,7 @@ function DebatePage() {
         {mode === "pick" && (
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <Panel className="p-6">
-              <Zap className="size-6 text-primary-300" />
+              <Zap className="size-6 text-brand-text" />
               <h2 className="mt-4 text-[24px]/8 font-bold">Quick Debate</h2>
               <p className="mt-2 text-[14px] text-secondary">
                 Jump into a topic that matches your interests.
@@ -45,7 +45,7 @@ function DebatePage() {
               </Button>
             </Panel>
             <Panel className="p-6">
-              <Plus className="size-6 text-primary-300" />
+              <Plus className="size-6 text-brand-text" />
               <h2 className="mt-4 text-[24px]/8 font-bold">Create Debate</h2>
               <p className="mt-2 text-[14px] text-secondary">Set the rules yourself.</p>
               <Button variant="secondary" className="mt-6 w-full" onClick={() => setMode("create")}>
