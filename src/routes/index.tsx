@@ -170,9 +170,9 @@ function HomePage() {
             </Button>
           </Panel>
 
-          <Panel className="bg-gradient-to-br from-[#0f6f66] to-primary-700 p-4">
-            <p className="text-[16px] font-bold">Debately Pro</p>
-            <p className="mt-1 text-[14px] text-muted-foreground">
+          <Panel className="border-transparent bg-gradient-to-br from-primary-700 to-primary-500 p-4">
+            <p className="text-[16px] font-bold text-white">Debately Pro</p>
+            <p className="mt-1 text-[14px] text-white/80">
               Deeper verdict analytics and custom room themes.
             </p>
             <Button variant="secondary" className="mt-4 w-full">
