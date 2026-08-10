@@ -170,6 +170,50 @@
   --motion-reveal: 600ms;
 }
 
+/* ---------- Light theme ---------- */
+.light {
+  --bg-canvas: #f4f0fe;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ece5fd;
+  --background: #f4f0fe;
+  --card: #ffffff;
+  --popover: #ffffff;
+
+  --foreground: #1d1233;
+  --card-foreground: #1d1233;
+  --popover-foreground: #1d1233;
+  --text-secondary: #4a3a70;
+  --muted-foreground: #4a3a70;
+  --text-muted: #6d5f92;
+
+  --primary: #6631db;
+  --primary-foreground: #ffffff;
+  --secondary: #ece5fd;
+  --secondary-foreground: #34117e;
+  --muted: #ece5fd;
+  --accent: #ece5fd;
+  --accent-foreground: #34117e;
+  --border: rgba(52, 17, 126, 0.14);
+  --border-strong: rgba(52, 17, 126, 0.26);
+  --input: rgba(52, 17, 126, 0.26);
+  --ring: #6631db;
+
+  --team-a: #6631db;
+  --team-a-soft: #491ab1;
+  --team-b: #b06508;
+  --team-b-soft: #8a4f06;
+
+  --success: #17825a;
+  --danger: #cc2137;
+  --warning: #a76f00;
+}
+
+.light .text-canvas {
+  color: #ffffff;
+}
+
+
+
 @layer base {
   * {
     border-color: var(--color-border);
