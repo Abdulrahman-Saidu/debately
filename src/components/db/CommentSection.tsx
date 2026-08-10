@@ -8,7 +8,7 @@ import type { Comment } from "@/lib/mock";
 
 export function CommentSection({
   comments,
-  className,
+  className = "",
 }: {
   comments: Comment[];
   className?: string;
