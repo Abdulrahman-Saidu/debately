@@ -89,9 +89,9 @@ function Sidebar() {
         })}
       </nav>
 
-      <div className="mt-6 rounded-lg bg-gradient-to-br from-primary-700 to-primary-500 p-4">
+      <div className="mt-6 rounded-lg border border-primary-500/40 bg-primary-700 p-4">
         <p className="text-[14px] font-bold text-white">Debately Pro</p>
-        <p className="mt-1 text-[12px] text-white/80">Deeper stats, custom themes, no ads.</p>
+        <p className="mt-1 text-[12px] text-primary-100">Deeper stats, custom themes, no ads.</p>
         <Button size="sm" variant="secondary" className="mt-3 w-full">
           Try Pro
         </Button>
@@ -194,7 +194,7 @@ function BottomNav() {
         <Zap className="size-5" />
         Quick Debate
       </Link>
-      <nav className="fixed inset-x-0 bottom-0 z-30 flex h-14 items-stretch border-t border-border bg-surface pb-[calc(20px+env(safe-area-inset-bottom))] md:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-30 flex h-16 items-stretch border-t border-border bg-surface pb-[calc(20px+env(safe-area-inset-bottom))] md:hidden">
         {MOBILE_NAV.map((item) => {
           const active = item.to === "/" ? path === "/" : path.startsWith(item.to);
           return (
@@ -202,11 +202,11 @@ function BottomNav() {
               key={item.to}
               to={item.to}
               className={cn(
-                "flex min-w-11 flex-1 flex-col items-center justify-center gap-1 pt-1 text-[11px] font-semibold",
+                "flex min-w-11 flex-1 flex-col items-center justify-center gap-1.5 pt-1 text-[11px] font-semibold tracking-tight",
                 active ? "text-brand-text" : "text-muted-foreground",
               )}
             >
-              <item.icon className="size-[22px]" />
+              <item.icon className="size-[26px]" strokeWidth={active ? 2.4 : 1.9} />
               {item.label}
             </Link>
           );

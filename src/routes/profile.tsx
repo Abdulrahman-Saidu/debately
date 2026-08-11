@@ -25,7 +25,7 @@ function ProfilePage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-[1000px]">
-        <div className="h-24 rounded-lg bg-gradient-to-r from-primary-900 to-primary-500" />
+        <div className="h-24 rounded-lg border border-border bg-primary-900" />
         <div className="-mt-8 flex flex-wrap items-end gap-4 px-4">
           <img
             src={avatarUrl(me.name)}
