@@ -41,7 +41,7 @@ function VerdictPage() {
       <BackButton to="/" />
       <div className="mx-auto flex max-w-[880px] flex-col gap-6">
         <Panel className="relative overflow-hidden p-10 text-center shadow-lg">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(102,49,219,0.45),transparent_70%)]" />
+          <div className="absolute inset-x-0 top-0 h-1 bg-primary-400" />
           <div className="relative">
             <p className="text-[12px] font-semibold uppercase tracking-widest text-subtle">
               {topics[0]!.title}
