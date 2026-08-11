@@ -111,59 +111,59 @@
 :root {
   --radius: 12px;
 
-  /* base palette */
-  --primary-900: #34117e;
-  --primary-700: #491ab1;
-  --primary-500: #6631db;
-  --primary-400: #7b45f0;
-  --primary-300: #a981ff;
-  --primary-200: #b796fe;
-  --primary-100: #d0bcfc;
+  /* base palette — deep teal */
+  --primary-900: #153d4c;
+  --primary-700: #15565b;
+  --primary-500: #168777;
+  --primary-400: #16a085;
+  --primary-300: #3fc0a5;
+  --primary-200: #7fd9c5;
+  --primary-100: #c2efe5;
 
   /* surfaces */
-  --bg-canvas: #121016;
-  --bg-surface: #1c1830;
-  --bg-elevated: #241f3d;
-  --background: #121016;
-  --card: #1c1830;
-  --popover: #241f3d;
+  --bg-canvas: #0d1622;
+  --bg-surface: #14253e;
+  --bg-elevated: #1b3547;
+  --background: #0d1622;
+  --card: #14253e;
+  --popover: #1b3547;
 
   /* text */
-  --foreground: #f7f5fd;
-  --card-foreground: #f7f5fd;
-  --popover-foreground: #f7f5fd;
-  --text-secondary: #d6ccf2;
-  --muted-foreground: #d6ccf2;
-  --text-muted: #b0a4d0;
+  --foreground: #f2f8f7;
+  --card-foreground: #f2f8f7;
+  --popover-foreground: #f2f8f7;
+  --text-secondary: #cadedb;
+  --muted-foreground: #cadedb;
+  --text-muted: #9ab4b6;
 
 
   /* semantic */
-  --primary: #6631db;
-  --primary-foreground: #f5f3fa;
-  --secondary: #241f3d;
-  --secondary-foreground: #f5f3fa;
-  --muted: #241f3d;
-  --accent: #241f3d;
-  --accent-foreground: #f5f3fa;
-  --destructive: #ff4d5e;
-  --destructive-foreground: #f5f3fa;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
-  --input: rgba(255, 255, 255, 0.16);
-  --ring: #a981ff;
-  --brand-text: #b796fe;
+  --primary: #16a085;
+  --primary-foreground: #06201c;
+  --secondary: #1b3547;
+  --secondary-foreground: #f2f8f7;
+  --muted: #1b3547;
+  --accent: #1b3547;
+  --accent-foreground: #f2f8f7;
+  --destructive: #ff5566;
+  --destructive-foreground: #f2f8f7;
+  --border: rgba(194, 239, 229, 0.1);
+  --border-strong: rgba(194, 239, 229, 0.2);
+  --input: rgba(194, 239, 229, 0.2);
+  --ring: #3fc0a5;
+  --brand-text: #5fd6bd;
 
   /* teams — single global mapping */
-  --team-a: #6631db;
-  --team-a-soft: #d0bcfc;
-  --team-b: #f0a84b;
-  --team-b-soft: #fbddb0;
+  --team-a: #16a085;
+  --team-a-soft: #7fd9c5;
+  --team-b: #e8a33d;
+  --team-b-soft: #f6d9a8;
 
   /* status */
-  --success: #3fcf8e;
-  --danger: #ff4d5e;
-  --warning: #ffc53d;
-  --live-pulse: #ff3b5c;
+  --success: #35c98d;
+  --danger: #ff5566;
+  --warning: #e8a33d;
+  --live-pulse: #ff4d67;
 
   /* motion tokens */
   --motion-micro: 150ms;
@@ -174,41 +174,41 @@
 
 /* ---------- Light theme ---------- */
 .light {
-  --bg-canvas: #f4f0fe;
+  --bg-canvas: #eef5f3;
   --bg-surface: #ffffff;
-  --bg-elevated: #ece5fd;
-  --background: #f4f0fe;
+  --bg-elevated: #dfeeea;
+  --background: #eef5f3;
   --card: #ffffff;
   --popover: #ffffff;
 
-  --foreground: #1d1233;
-  --card-foreground: #1d1233;
-  --popover-foreground: #1d1233;
-  --text-secondary: #4a3a70;
-  --muted-foreground: #4a3a70;
-  --text-muted: #6d5f92;
+  --foreground: #0e2430;
+  --card-foreground: #0e2430;
+  --popover-foreground: #0e2430;
+  --text-secondary: #395258;
+  --muted-foreground: #395258;
+  --text-muted: #5c7a7c;
 
-  --primary: #6631db;
+  --primary: #0f7d69;
   --primary-foreground: #ffffff;
-  --secondary: #ece5fd;
-  --secondary-foreground: #34117e;
-  --muted: #ece5fd;
-  --accent: #ece5fd;
-  --accent-foreground: #34117e;
-  --border: rgba(52, 17, 126, 0.14);
-  --border-strong: rgba(52, 17, 126, 0.26);
-  --input: rgba(52, 17, 126, 0.26);
-  --ring: #6631db;
-  --brand-text: #491ab1;
+  --secondary: #dfeeea;
+  --secondary-foreground: #153d4c;
+  --muted: #dfeeea;
+  --accent: #dfeeea;
+  --accent-foreground: #153d4c;
+  --border: rgba(21, 61, 76, 0.14);
+  --border-strong: rgba(21, 61, 76, 0.26);
+  --input: rgba(21, 61, 76, 0.26);
+  --ring: #0f7d69;
+  --brand-text: #0d6a59;
 
-  --team-a: #6631db;
-  --team-a-soft: #491ab1;
-  --team-b: #b06508;
-  --team-b-soft: #8a4f06;
+  --team-a: #0f7d69;
+  --team-a-soft: #0d6a59;
+  --team-b: #9a6510;
+  --team-b-soft: #7a4f08;
 
-  --success: #17825a;
-  --danger: #cc2137;
-  --warning: #a76f00;
+  --success: #12805c;
+  --danger: #c81f34;
+  --warning: #8a5d05;
 }
 
 .light .text-canvas {
