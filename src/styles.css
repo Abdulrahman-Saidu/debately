@@ -64,9 +64,9 @@
   --color-sidebar: var(--bg-surface);
   --color-sidebar-foreground: var(--foreground);
 
-  --shadow-sm: 0 2px 8px rgba(52, 17, 126, 0.24);
-  --shadow-md: 0 8px 24px rgba(52, 17, 126, 0.32);
-  --shadow-lg: 0 16px 48px rgba(52, 17, 126, 0.4);
+  --shadow-sm: 0 2px 8px rgba(8, 28, 34, 0.24);
+  --shadow-md: 0 8px 24px rgba(8, 28, 34, 0.32);
+  --shadow-lg: 0 16px 48px rgba(8, 28, 34, 0.4);
 
   --ease-micro: ease-out;
   --animate-tick: tick 600ms cubic-bezier(0.4, 0, 0.2, 1);

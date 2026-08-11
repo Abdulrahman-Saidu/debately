@@ -15,7 +15,7 @@ export const TEAM = {
     softBg: "bg-team-a/15",
     softText: "text-team-a-soft",
     border: "border-team-a",
-    ring: "shadow-[0_0_0_2px_var(--team-a),0_8px_24px_rgba(52,17,126,0.32)]",
+    ring: "shadow-[0_0_0_2px_var(--team-a),0_8px_24px_rgba(8,28,34,0.32)]",
     stroke: "var(--team-a)",
   },
   B: {
@@ -25,7 +25,7 @@ export const TEAM = {
     softBg: "bg-team-b/15",
     softText: "text-team-b-soft",
     border: "border-team-b",
-    ring: "shadow-[0_0_0_2px_var(--team-b),0_8px_24px_rgba(52,17,126,0.32)]",
+    ring: "shadow-[0_0_0_2px_var(--team-b),0_8px_24px_rgba(8,28,34,0.32)]",
     stroke: "var(--team-b)",
   },
 } as const;
