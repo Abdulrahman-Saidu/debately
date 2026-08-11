@@ -189,7 +189,7 @@ function BottomNav() {
     <>
       <Link
         to="/debate"
-        className="fixed bottom-[96px] left-1/2 z-40 flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-primary-500 px-6 text-[14px] font-bold text-white shadow-md md:hidden"
+        className="fixed bottom-[108px] left-1/2 z-40 flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-primary-500 px-6 text-[14px] font-bold text-white shadow-md md:hidden"
       >
         <Zap className="size-5" />
         Quick Debate
